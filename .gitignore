@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Local Sessions, Cookies & Profile State (STRICTLY SENSITIVE)
+src/auth/sessions/
+src/auth/sessions/*
+src/auth/user_data*/
+src/auth/user_data*
+user_data*/
+user_data_*
+*.session.json
+google-auth.json
+*.json.bak
+*.cookies.json
+
+# Logs & Output
+logs/
+*.log
+screenshots/
+screenshots/*
+temp/
+scratch/
+test-results/
+playwright-report/
+blob-report/
+
+# Virtual Environments
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS Metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/

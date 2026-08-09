@@ -1,0 +1,62 @@
+{
+  "name": "auto-profile-updater",
+  "version": "1.0.0",
+  "description": "Standalone Playwright automation project for automatically updating job portal profiles (Naukri, Indeed, LinkedIn, Foundit, Apna, etc.)",
+  "main": "scheduler.js",
+  "type": "module",
+  "scripts": {
+    "start": "node scheduler.js",
+    "start:scheduler": "node scheduler.js",
+    "run-all": "node src/run_all.js",
+    "naukri:update": "node src/naukri/update_profile.js",
+    "indeed:update": "node src/indeed/update_profile.js",
+    "linkedin:update": "node src/linkedin/update_profile.js",
+    "foundit:update": "node src/foundit/update_profile.js",
+    "apna:update": "node src/apna/update_profile.js",
+    "greenhouse:update": "node src/greenhouse/update_profile.js",
+    "hirist:update": "node src/hirist/update_profile.js",
+    "uplers:update": "node src/uplers/update_profile.js",
+    "mycareernet:update": "node src/mycareernet/update_profile.js",
+    "instahyre:update": "node src/instahyre/update_profile.js",
+    "unstop:update": "node src/unstop/update_profile.js",
+    "iimjobs:update": "node src/iimjobs/update_profile.js",
+    "setup:all": "node src/auth/setup_all.js",
+    "naukri:setup": "node src/auth/setup_naukri.js",
+    "indeed:setup": "node src/auth/setup_indeed.js",
+    "linkedin:setup": "node src/auth/setup_linkedin.js",
+    "foundit:setup": "node src/auth/setup_foundit.js",
+    "apna:setup": "node src/auth/setup_apna.js",
+    "greenhouse:setup": "node src/auth/setup_greenhouse.js",
+    "hirist:setup": "node src/auth/setup_hirist.js",
+    "uplers:setup": "node src/auth/setup_uplers.js",
+    "mycareernet:setup": "node src/auth/setup_mycareernet.js",
+    "instahyre:setup": "node src/auth/setup_instahyre.js",
+    "unstop:setup": "node src/auth/setup_unstop.js",
+    "iimjobs:setup": "node src/auth/setup_iimjobs.js",
+    "github:setup": "node src/auth/setup_github.js",
+    "auto:setup": "node src/auth/setup_auto.js",
+    "discover:setup": "node src/auth/discover.js",
+    "naukri:apply": "node src/naukri/apply.js",
+    "indeed:apply": "node src/indeed/apply.js",
+    "linkedin:apply": "node src/linkedin/apply.js",
+    "linkedin:post": "node src/linkedin/post.js"
+  },
+  "keywords": [
+    "job-automation",
+    "playwright",
+    "profile-updater",
+    "naukri",
+    "indeed",
+    "linkedin"
+  ],
+  "author": "Sachin",
+  "license": "ISC",
+  "dependencies": {
+    "@playwright/test": "^1.60.0",
+    "dotenv": "^17.4.2",
+    "node-cron": "^3.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.1"
+  }
+}
